@@ -2,7 +2,9 @@
 
 Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar anúncios de carros usados nos EUA (`vehicles_us.csv`, 51.525 anúncios). Projeto do Sprint 5 do curso de Analista de Dados da TripleTen.
 
-**App online:** RENDER_URL
+**App online:** https://vehicles-dashboard-5ng9.onrender.com
+
+> No plano gratuito do Render o app dorme após um período sem uso; o primeiro acesso pode levar 30 a 60 segundos.
 
 ## O que o app faz
 
