@@ -1,2 +1,34 @@
-# vehicles-dashboard
-Dashboard web em Streamlit para analise de anuncios e venda de carros (Projeto Sprint 5 - TripleTen)
+# Painel de anúncios de venda de carros
+
+Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar anúncios de carros usados nos EUA (`vehicles_us.csv`, 51.525 anúncios). Projeto do Sprint 5 do curso de Analista de Dados da TripleTen.
+
+**App online:** RENDER_URL
+
+## O que o app faz
+
+- **Filtros** na barra lateral por fabricante e faixa de preço.
+- **Indicadores**: número de anúncios, preço mediano e média de dias no site.
+- **Histograma** interativo (plotly-express) da coluna escolhida: quilometragem, preço, ano do modelo ou dias anunciado, colorido por condição (caixa de seleção).
+- **Gráfico de dispersão** de preço x quilometragem (botão).
+- Caixa de seleção para ver a tabela de dados.
+
+## Estrutura
+
+```
+.
+├── README.md
+├── app.py                 # aplicativo Streamlit
+├── vehicles_us.csv        # dados
+├── requirements.txt       # pandas, plotly_express, streamlit
+├── notebooks
+│   └── EDA.ipynb          # análise exploratória com plotly-express
+└── .streamlit
+    └── config.toml        # configuração para o Render
+```
+
+## Como rodar localmente
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
