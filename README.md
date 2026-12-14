@@ -14,6 +14,14 @@ Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar an
 - **Gráfico de dispersão** de preço x quilometragem (botão).
 - Caixa de seleção para ver a tabela de dados.
 
+## 🚀 Tecnologias
+
+- Python: pandas, plotly-express
+- Streamlit (aplicativo web)
+- Render (publicação do app)
+- Jupyter Notebook (análise exploratória)
+- Git e GitHub
+
 ## Estrutura
 
 ```
@@ -34,3 +42,7 @@ Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar an
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/juliarocha-comercial) | juliagabriellerocha@outlook.com
