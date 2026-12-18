@@ -21,6 +21,7 @@ Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar an
 - Render (publicação do app)
 - Jupyter Notebook (análise exploratória)
 - Git e GitHub
+- Ambiente: Python 3 com as bibliotecas do `requirements.txt` (pandas, plotly_express e streamlit)
 
 ## Estrutura
 
@@ -42,6 +43,12 @@ Aplicativo web feito em **Streamlit** e publicado no **Render** para explorar an
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+## ⚠️ Limitações e próximos passos
+
+- Os dados são de anúncios, não de vendas fechadas: o preço anunciado pode ser diferente do preço final.
+- O `requirements.txt` ainda não fixa as versões das bibliotecas.
+- Próximo passo: fixar as versões no `requirements.txt` e incluir no app uma visão de preço por idade e condição do veículo.
 
 ## 📫 Contato
 
